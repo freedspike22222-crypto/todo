@@ -21,4 +21,6 @@ A browser-only todo app (Japanese UI). Plain HTML/CSS/JavaScript: no build step,
 
 ## Repository
 
-This is its own git repository, separate from the parent `C:\claude code` repo (which ignores `todo/`). Remote `origin` is the public GitHub repo `freedspike22222-crypto/todo` (branch `main`). GitHub Pages serves the repo root of `main` at https://freedspike22222-crypto.github.io/todo/, so every push to `main` deploys. Git user name/email are set in the repo-local config only.
+This is its own git repository, separate from the parent `C:\claude code` repo (which ignores `todo/`). Remote `origin` is the public GitHub repo `freedspike22222-crypto/todo` (branch `main`). GitHub Pages serves the repo root of `main` at https://freedspike22222-crypto.github.io/todo/, so every push to `main` deploys.
+
+Also deployed to Vercel (project `todo` in team `abc-cdd1`, production URL https://todo-two-beta-83.vercel.app/), with no build step: the repo root is served. Vercel is not connected to the GitHub repo, so pushes do not deploy there; redeploy with `vercel deploy --prod` from this folder (`.vercel/` holds the project link and is gitignored). Git user name/email are set in the repo-local config only.

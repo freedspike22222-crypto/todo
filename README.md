@@ -4,7 +4,10 @@
 
 ## 使い方
 
-公開版: https://freedspike22222-crypto.github.io/todo/
+公開版:
+
+- GitHub Pages: https://freedspike22222-crypto.github.io/todo/
+- Vercel: https://todo-two-beta-83.vercel.app/
 
 手元では `index.html` をダブルクリックしてブラウザで開くだけです。
 
