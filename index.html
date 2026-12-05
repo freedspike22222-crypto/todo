@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>やることリスト</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>やることリスト</h1>
+
+    <p id="storage-warning" class="warning" role="alert" hidden>
+      このブラウザでは保存できません。ページを閉じると内容が消えます。
+    </p>
+
+    <div class="card">
+      <form id="new-todo-form" class="new-todo" autocomplete="off">
+        <label for="new-todo" class="visually-hidden">新しいやること</label>
+        <input id="new-todo" type="text" placeholder="やることを入力して Enter" maxlength="200" autofocus>
+        <button type="submit" class="btn-primary">追加</button>
+      </form>
+
+      <div id="toolbar" class="toolbar" hidden>
+        <label class="toggle-all">
+          <input id="toggle-all" type="checkbox">
+          すべて完了にする
+        </label>
+      </div>
+
+      <ul id="todo-list" class="todo-list" aria-label="やること一覧"></ul>
+      <p id="empty" class="empty"></p>
+
+      <footer id="footer" class="footer" hidden>
+        <span id="count" aria-live="polite"></span>
+        <nav class="filters" aria-label="表示の絞り込み">
+          <a href="#/" data-filter="all">すべて</a>
+          <a href="#/active" data-filter="active">未完了</a>
+          <a href="#/completed" data-filter="completed">完了済み</a>
+        </nav>
+        <button id="clear-completed" type="button" class="link-btn">完了済みを削除</button>
+      </footer>
+    </div>
+
+    <p class="hint">項目をダブルクリックすると編集できます。データはこのブラウザ内に保存されます。</p>
+  </main>
+
+  <script src="todo-core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

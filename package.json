@@ -1,0 +1,9 @@
+{
+  "name": "todo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ブラウザで動くシンプルなやることリスト",
+  "scripts": {
+    "test": "node --test"
+  }
+}
