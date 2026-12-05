@@ -21,4 +21,4 @@ A browser-only todo app (Japanese UI). Plain HTML/CSS/JavaScript: no build step,
 
 ## Repository
 
-This is its own git repository, separate from the parent `C:\claude code` repo (which ignores `todo/`). Remote `origin` is the private GitHub repo `freedspike22222-crypto/todo` (branch `main`). Git user name/email are set in the repo-local config only.
+This is its own git repository, separate from the parent `C:\claude code` repo (which ignores `todo/`). Remote `origin` is the public GitHub repo `freedspike22222-crypto/todo` (branch `main`). GitHub Pages serves the repo root of `main` at https://freedspike22222-crypto.github.io/todo/, so every push to `main` deploys. Git user name/email are set in the repo-local config only.
